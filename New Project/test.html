@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning HTML</title>
+    <style>
+        ul{
+            color: cornflowerblue;
+        }
+    </style>
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+
+    <h1 class="myFirstClass">Learning HTML</h1>
+
+    <p>
+        I am creating a project called <strong><em><u>Event Invitation Page</u></em></strong>. I will be creating this project using HTML and Basic CSS. This is going to help me understand the concepts better and do a quick revision of the course items. Here I am creating this mini project as it will give me confidence into my skills. 
+        <br>
+        Post this, I will be learning about Javascript. Once I complete 60% of the JavaScript portion I'll be enrolling into the advanced projects where we will create add a lot more functionalities to the project. 
+    </p>
+
+    <hr>
+
+    <h1 class="myFirstClass">Lists in HTML</h1>
+
+    <h2 class="myFirstClass">Ordered List</h2>
+    <ol type="I" style="color:cyan;">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Orange</li>
+    </ol>
+
+    <h2>Unordered List</h2>
+    <ul type="square">
+        <li>Apple</li>
+        <li>Mango</li>
+        <li>Orange</li>
+    </ul>
+
+    <h2 class="myFirstClass">Definition List</h2>
+    <dl>
+        <dt>Herbivore</dt>
+        <dd>Animals who eat plants.</dd>
+
+        <dt>Carnivore</dt>
+        <dd>Animals who eat flesh of other animals.</dd>
+
+        <dt>Omnivore</dt>
+        <dd>Animals who eat both plants and flesh of other animals.</dd>
+    </dl>
+
+    <hr>
+
+    <h1>Media Tags</h1>
+
+    <h2>Image</h2>
+    <img src="https://placehold.co/400x200/red/white?text=Hello+There!&font=playfair+display" alt="This is a placeholder image.">
+
+    <h2>Audio</h2>
+    <audio src="" controls></audio>
+
+    <h2>Video</h2>
+    <video src="" controls></video>
+
+    <h2 id="myIframe">Iframes</h2>
+    <p>IFrames stand for Inline frames. They are used to embed a different website into your own website.</p>
+
+    <h3>Google Maps</h3>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.832459035044!2d77.68905927577966!3d12.98256551463639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae117a71f97f21%3A0x2469a196a819894f!2sXMMR%2B2PH%20Google%20Ananta%2C%20Mahadevapura%2C%20Bengaluru%2C%20Karnataka%20560037!5e0!3m2!1sen!2sin!4v1756538557328!5m2!1sen!2sin" width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <h3>YouTube Video</h3>
+    <iframe width="400" height="200" src="https://www.youtube.com/embed/Ld3QGReQo3E?si=j9cGByulkbzPzmuB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <hr>
+
+    <h1>Tables in HTML</h1>
+
+    <table border="1" cellpadding="10" cellspacing="0" align="center" width="70%">
+        <thead>
+            <tr>
+                <th rowspan="2">Roll No</th>
+                <th rowspan="2">Name</th>
+                <th rowspan="2">Gender</th>
+                <th colspan="2">Other Details</th>
+            </tr>
+            <tr>
+                <th>Height</th>
+                <th>Weight</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Akash</td>
+                <td>Male</td>
+                <td>5'11</td>
+                <td>72</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Bhanu</td>
+                <td>Male</td>
+                <td>5'8</td>
+                <td>67</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Charu</td>
+                <td>Female</td>
+                <td>5'5</td>
+                <td>64</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Nested Tables in HTML</h2>
+
+    <table border="1" cellspacing="0" cellpadding="10">
+        <tr>
+            <td>
+                <table border="1" cellspacing="0" cellpadding="10">
+                    <tr>
+                        <td>Nested Table 1</td>
+                        <td>Nested Table 2</td>
+                    </tr>
+                    <tr>
+                        <td>Nested Table 3</td>
+                        <td>Nested Table 4</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td>Row 2</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h1>Forms in HTML</h1>
+
+    <form action="#" method="get" id="myForm">
+
+        <label for="name">Name: </label>
+        <input type="text" placeholder="Enter your Name" name="name" id="name"> <br><br>
+
+        <label for="emailId">Email Id: </label>
+        <input type="email" placeholder="Enter your Email ID" name="emailId" id="emailId"> <br><br>
+
+        <label for="password">Password: </label>
+        <input type="password" placeholder="Enter your Password" name="password" id="password"> <br><br>
+
+        <input type="radio" name="gender" value="male" id="male"> 
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <input type="checkbox" name="hobby" value="swimming" id="swimming">
+        <label for="swimming">Swimming</label>
+        <input type="checkbox" name="hobby" value="cooking" id="cooking">
+        <label for="cooking">Cooking</label>
+        <input type="checkbox" name="hobby" value="reading" id="reading">
+        <label for="reading">Reading</label>
+        <br><br>
+
+        <label for="country">Country:</label>
+        <select name="country" id="country">
+            <option>India</option>
+            <option>Canada</option>
+            <option>Japan</option>
+        </select> <br><br>
+
+        <label for="feedback">Feedback:</label>
+        <textarea placeholder=" Please share your valuable feedback!" name="feedback" id="feedback"></textarea> <br><br>
+
+        <input type="checkbox" name="newsletter"> Subscribe to our newsletter? <br><br>
+
+        <input type="submit"> <input type="reset">
+
+    </form>
+
+
+    <br><br><br><br><br><br>
+    
+</body>
+</html>

@@ -1,0 +1,21 @@
+body{
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #dbdee1;
+    color: #333;
+    margin: 50px;
+    padding: 100px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+section img {
+    width: 800px;
+    height: 400px;
+    margin: 40px auto;
+    border-radius: 12px;
+    display: block;
+    text-align: center;
+}
+
